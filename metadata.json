@@ -1,0 +1,5 @@
+{
+  "name": "Transparent To-Do",
+  "description": "A sleek, transparent to-do application that floats on your desktop, allowing you to manage tasks without losing sight of what's behind it. Perfect for keeping track of your daily goals right next to your work.",
+  "requestFramePermissions": []
+}
